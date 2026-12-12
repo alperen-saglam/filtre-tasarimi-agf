@@ -8,7 +8,6 @@ Kesim frekansı 1,3 kHz olan 2. dereceden Butterworth aktif alçak geçiren filt
 ## Tasarım
 
 FilterPro'da birim kazançlı **Sallen-Key** topolojisi seçildi.
-<img width="808" height="541" alt="Ekran görüntüsü 2026-12-12 184515" src="https://github.com/user-attachments/assets/f6f04bc8-eb97-4ed8-b290-631c91704171" />
 
 <img width="711" height="420" alt="Ekran görüntüsü 2026-12-12 184338" src="https://github.com/user-attachments/assets/9ba803d7-178a-41cb-b2c1-ece38e68164e" />
 
